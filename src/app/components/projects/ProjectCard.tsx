@@ -8,7 +8,14 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { ProjectCardProps } from "@/Types/types";
-import { ChevronUp, Code, ExternalLink, Globe, Sparkles } from "lucide-react";
+import {
+  ChevronUp,
+  Clock,
+  Code,
+  ExternalLink,
+  Globe,
+  Sparkles,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
@@ -74,13 +81,22 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             {/* Overlay Gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#030014] to-transparent opacity-80" />
 
-            {isNew && (
-              <div className="absolute top-4 right-4 bg-gradient-to-r from-red-600 to-red-900 text-white px-3 py-1 rounded-full flex items-center gap-1.5 shadow-lg z-10 border border-white/10">
-                <Sparkles className="w-3 h-3 text-white" />
+            {project.comingSoon ? (
+              <div className="absolute top-4 right-4 bg-[#030014]/80 backdrop-blur-md text-white px-3 py-1 rounded-full flex items-center gap-1.5 shadow-lg z-10 border border-white/20">
+                <Clock className="w-3 h-3 text-red-400" />
                 <span className="text-[10px] font-bold tracking-wider">
-                  NEW
+                  COMING SOON
                 </span>
               </div>
+            ) : (
+              isNew && (
+                <div className="absolute top-4 right-4 bg-gradient-to-r from-red-600 to-red-900 text-white px-3 py-1 rounded-full flex items-center gap-1.5 shadow-lg z-10 border border-white/10">
+                  <Sparkles className="w-3 h-3 text-white" />
+                  <span className="text-[10px] font-bold tracking-wider">
+                    NEW
+                  </span>
+                </div>
+              )
             )}
           </div>
 
@@ -129,9 +145,9 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
 
         <CardFooter className="p-6 pt-2 flex gap-4">
           <ProjectLinkButton
-            href={project.demo}
-            label="Live Demo"
-            icon={Globe}
+            href={project.comingSoon ? undefined : project.demo}
+            label={project.comingSoon ? "Coming Soon" : "Live Demo"}
+            icon={project.comingSoon ? Clock : Globe}
             className="hover:bg-red-600 hover:border-red-500 hover:shadow-red-600/20"
           />
           <ProjectLinkButton
