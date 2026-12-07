@@ -11,6 +11,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import {
+  Clock,
   Code,
   Globe,
   User,
@@ -91,6 +92,15 @@ const ProjectDetails = async ({ params }: Props) => {
                 >
                   {project.role}
                 </Badge>
+                {project.comingSoon && (
+                  <Badge
+                    variant="secondary"
+                    className="bg-white/10 text-white hover:bg-black border-white/20 px-3 py-1 font-bold tracking-wider flex items-center gap-1.5"
+                  >
+                    <Clock className="w-3 h-3 text-red-400" />
+                    Coming Soon
+                  </Badge>
+                )}
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-red-100 to-slate-400">
@@ -102,7 +112,16 @@ const ProjectDetails = async ({ params }: Props) => {
               </p>
 
               <div className="flex flex-wrap gap-4 mt-4">
-                {project.demo && (
+                {project.comingSoon && (
+                  <Button
+                    disabled
+                    className="bg-white/5 text-slate-400 px-8 py-6 text-lg rounded-xl flex gap-2 font-bold uppercase tracking-widest border border-white/10"
+                  >
+                    <Clock className="w-5 h-5" />
+                    Launching Soon
+                  </Button>
+                )}
+                {!project.comingSoon && project.demo && (
                   <Link
                     href={project.demo}
                     target={

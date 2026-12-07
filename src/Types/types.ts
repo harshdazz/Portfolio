@@ -9,6 +9,8 @@ export interface Project {
   date: string;
   images: string[];
   videos?: string[];
+  /** Still in development: shows a "Coming Soon" badge instead of a live demo. */
+  comingSoon?: boolean;
 }
 export interface ProjectCardProps {
   project: Project;
