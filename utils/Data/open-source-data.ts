@@ -27,6 +27,16 @@ export const OPEN_SOURCE_GITHUB_SEARCH =
 export const contributions: Contribution[] = [
   // Merged
   {
+    repo: "openai/codex-security",
+    number: 2822,
+    title:
+      "fix(windows): identify the failing path during workbench output creation",
+    status: "merged",
+    date: "2026-12-07",
+    stars: 14600,
+    language: "TypeScript",
+  },
+  {
     repo: "github/spec-kit",
     number: 5606,
     title: "fix(git): keep double quotes in commit messages on PowerShell 5.1",
@@ -118,16 +128,6 @@ export const contributions: Contribution[] = [
     status: "open",
     date: "2026-11-27",
     stars: 2633,
-    language: "TypeScript",
-  },
-  {
-    repo: "openai/codex-security",
-    number: 2822,
-    title:
-      "fix(windows): identify the failing path during workbench output creation",
-    status: "open",
-    date: "2026-11-24",
-    stars: 14597,
     language: "TypeScript",
   },
   {
