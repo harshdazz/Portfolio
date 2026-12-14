@@ -19,7 +19,7 @@ export interface Contribution {
   language: "TypeScript" | "Python";
 }
 
-export const OPEN_SOURCE_LAST_SYNCED = "2026-12-07";
+export const OPEN_SOURCE_LAST_SYNCED = "2026-12-14";
 
 export const OPEN_SOURCE_GITHUB_SEARCH =
   "https://github.com/search?q=author%3Aharshdazz+is%3Apr+-user%3Aharshdazz&type=pullrequests";
@@ -27,13 +27,23 @@ export const OPEN_SOURCE_GITHUB_SEARCH =
 export const contributions: Contribution[] = [
   // Merged
   {
+    repo: "doobidoo/mcp-memory-service",
+    number: 2230,
+    title:
+      "fix(cli): escape what a cp1252 stdout cannot encode instead of exiting 1",
+    status: "merged",
+    date: "2026-12-13",
+    stars: 2207,
+    language: "Python",
+  },
+  {
     repo: "openai/codex-security",
     number: 2822,
     title:
       "fix(windows): identify the failing path during workbench output creation",
     status: "merged",
     date: "2026-12-07",
-    stars: 14600,
+    stars: 14715,
     language: "TypeScript",
   },
   {
@@ -42,7 +52,7 @@ export const contributions: Contribution[] = [
     title: "fix(git): keep double quotes in commit messages on PowerShell 5.1",
     status: "merged",
     date: "2026-12-01",
-    stars: 154225,
+    stars: 155470,
     language: "Python",
   },
   {
@@ -51,7 +61,7 @@ export const contributions: Contribution[] = [
     title: "fix(cli): keep a file's line endings when a codemod rewrites it",
     status: "merged",
     date: "2026-11-25",
-    stars: 13560,
+    stars: 13637,
     language: "TypeScript",
   },
   {
@@ -60,7 +70,7 @@ export const contributions: Contribution[] = [
     title: "fix(help_docs): use forward slashes in doc source links on Windows",
     status: "merged",
     date: "2026-11-16",
-    stars: 16922,
+    stars: 17049,
     language: "Python",
   },
   {
@@ -69,7 +79,7 @@ export const contributions: Contribution[] = [
     title: "fix(mastery): stop tutoring-memory retries from growing every turn",
     status: "merged",
     date: "2026-11-15",
-    stars: 66047,
+    stars: 67300,
     language: "Python",
   },
   {
@@ -78,7 +88,7 @@ export const contributions: Contribution[] = [
     title: "fix(providers): Azure credentials from the UI work for model calls",
     status: "merged",
     date: "2026-11-13",
-    stars: 42555,
+    stars: 42848,
     language: "TypeScript",
   },
   {
@@ -87,7 +97,7 @@ export const contributions: Contribution[] = [
     title: "fix(chat): keep the typed message on failed send and in a new chat",
     status: "merged",
     date: "2026-11-13",
-    stars: 42555,
+    stars: 42848,
     language: "TypeScript",
   },
   {
@@ -96,7 +106,7 @@ export const contributions: Contribution[] = [
     title: "fix(sources): stop offering archive files in the upload picker",
     status: "merged",
     date: "2026-11-13",
-    stars: 42555,
+    stars: 42848,
     language: "TypeScript",
   },
   {
@@ -106,7 +116,7 @@ export const contributions: Contribution[] = [
       "fix(runtime): retry venv swaps denied while Windows releases handles",
     status: "merged",
     date: "2026-11-10",
-    stars: 34977,
+    stars: 35746,
     language: "Python",
   },
   {
@@ -116,7 +126,7 @@ export const contributions: Contribution[] = [
       "fix(llm): leave temperature out for gpt-5 and o-series agentic calls",
     status: "merged",
     date: "2026-10-31",
-    stars: 66047,
+    stars: 67300,
     language: "Python",
   },
 
@@ -127,7 +137,7 @@ export const contributions: Contribution[] = [
     title: "fix(jinja): treat none in a list or dict as a membership test",
     status: "open",
     date: "2026-11-27",
-    stars: 2633,
+    stars: 2640,
     language: "TypeScript",
   },
   {
@@ -136,7 +146,7 @@ export const contributions: Contribution[] = [
     title: "fix(types): read local images referenced by a Windows path",
     status: "open",
     date: "2026-11-14",
-    stars: 306,
+    stars: 308,
     language: "Python",
   },
   {
@@ -145,7 +155,7 @@ export const contributions: Contribution[] = [
     title: "fix(core): stop nesting lc_kwargs in outputVersion v1 messages",
     status: "open",
     date: "2026-10-07",
-    stars: 18387,
+    stars: 18396,
     language: "TypeScript",
   },
 ];
